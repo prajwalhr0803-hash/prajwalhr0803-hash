@@ -2,7 +2,7 @@
 
 **Software Engineer · Full Stack Developer · AI/LLM & Network Automation**
 
-Bengaluru, India · [Website](https://me-wi.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/prajwal-h-rao-a5849825a) · [Email](mailto:prajwalhr0803@gmail.com)
+Bengaluru, India · [Website](https://me-wi-site.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/prajwal-h-rao-a5849825a) · [Email](mailto:prajwalhr0803@gmail.com)
 
 I build production web applications and agentic LLM systems. One year of full-stack delivery at Maplelabs with React, TypeScript, Next.js, Node.js, Express, and REST APIs.
 
